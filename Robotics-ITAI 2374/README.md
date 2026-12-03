@@ -1,1 +1,1 @@
-
+This is an intermediate course on the use, methods, and handling of different Artificial Intelligence (AI) systems while utilizing Robotic Operating Systems (ROS). This course will give students an idea of the applications and configurations of AI Platforms for small and commercial-grade robots. ROS is a well-known operating system used primarily for efficiency in configuring sensors used in robots that allow for documentation and troubleshooting AI Systems.
