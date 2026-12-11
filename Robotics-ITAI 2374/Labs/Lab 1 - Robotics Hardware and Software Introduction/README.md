@@ -1,1 +1,1 @@
-
+On Friday October 16th, we covered up the wires with rubber strands. Next, we went to the official Raspberry Pi website and downloaded the Raspberry Pi software. After that, we downloaded the software onto the chip and plugged it into the robot. I learned that there is also a Raspberry Pi software and that in order to use it, you have to download it onto the chip. We’re going to be using the Raspberry Pi software for coding. 
