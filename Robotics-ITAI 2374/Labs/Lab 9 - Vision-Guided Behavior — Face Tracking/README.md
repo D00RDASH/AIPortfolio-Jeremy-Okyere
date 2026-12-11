@@ -1,1 +1,1 @@
-
+For this lab, I ran the face tracking command, number 7. The robot spotted Alissa’s face and followed it as she moved around while Jasmine recorded the video. Also while the robot was following Alissa’s face, I put the live camera feed up so my team and I could see what the robot was seeing.
