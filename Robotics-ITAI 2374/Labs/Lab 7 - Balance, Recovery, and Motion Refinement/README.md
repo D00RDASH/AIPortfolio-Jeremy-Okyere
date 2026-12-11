@@ -1,1 +1,1 @@
-
+For Lab 7, my team and I recorded a video of running the all commands from the function demonstration program, #2 from fun python projects. The commands were numbered, 1 – 15 were actions like stand, lie, push-up, and 16 – 27 were sounds like angry, woohoo, confused.
