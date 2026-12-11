@@ -15,6 +15,8 @@ The downsides of using the raspberry pi in robotics:
 ●	The raspberries’ CPU and GPU produce more heat so it consumes more power than a microcontroller.
 ●	Pi runs Linux causing it to clash with resource-intensive apps, hardware drivers that may need extra setup or unavailable, and users that aren’t familiar Linux and are more familiar with Windows or MacOS.
 
+To see Raspberry Pi Presentation Click Here: https://drive.google.com/drive/folders/14NRH6-aVFEG69hPe2nCPFky0BLuQ3ego?usp=sharing
+
  
   
  
